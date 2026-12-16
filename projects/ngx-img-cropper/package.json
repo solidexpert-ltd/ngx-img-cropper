@@ -1,7 +1,7 @@
 {
   "name": "@solidexpert/ngx-img-cropper",
   "version": "14.0.1",
-  "description": "Image cropping tool for Angular. Maintained by solidexpert-ltd.",
+  "description": "Canvas-based image cropping component for Angular 22 with touch support and configurable aspect ratios.",
   "license": "MIT",
   "repository": {
     "type": "git",
@@ -10,7 +10,7 @@
   "bugs": {
     "url": "https://github.com/solidexpert-ltd/ngx-img-cropper/issues"
   },
-  "homepage": "https://github.com/solidexpert-ltd/ngx-img-cropper#readme",
+  "homepage": "https://docs.solid.expert/library/ngx-img-cropper",
   "engines": {
     "node": "^22.22.3 || ^24.15.0 || >=26"
   },

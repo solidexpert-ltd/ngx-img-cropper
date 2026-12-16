@@ -1,5 +1,11 @@
 # ngx-img-cropper
 
+<!-- solidexpert-ecosystem-start -->
+[![npm version](https://img.shields.io/npm/v/%40solidexpert%2Fngx-img-cropper?color=cb3837&label=npm)](https://www.npmjs.com/package/@solidexpert/ngx-img-cropper) [![Docs](https://img.shields.io/badge/docs-docs.solid.expert-3f78e0)](https://docs.solid.expert/library/ngx-img-cropper) [![Maintained by Solidexpert](https://img.shields.io/badge/maintained%20by-solid.expert-1f2937)](https://solid.expert)
+
+> **Documentation:** [https://docs.solid.expert/library/ngx-img-cropper](https://docs.solid.expert/library/ngx-img-cropper) · **npm:** [`@solidexpert/ngx-img-cropper`](https://www.npmjs.com/package/@solidexpert/ngx-img-cropper) · **GitHub:** [solidexpert-ltd/ngx-img-cropper](https://github.com/solidexpert-ltd/ngx-img-cropper) · **Website:** [solid.expert](https://solid.expert)
+<!-- solidexpert-ecosystem-end -->
+
 Maintained by [solidexpert-ltd](https://github.com/solidexpert-ltd). This package is published as [`@solidexpert/ngx-img-cropper`](https://www.npmjs.com/package/@solidexpert/ngx-img-cropper).
 
 Upstream project: [web-dave/ngx-img-cropper](https://github.com/web-dave/ngx-img-cropper).
